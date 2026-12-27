@@ -1,0 +1,30 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "uz.fazliddin.javob"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "uz.fazliddin.javob"
+        minSdk 33
+        targetSdk 35
+        versionCode 4
+        versionName "1.1"
+    }
+
+    buildTypes {
+        debug {
+            minifyEnabled false
+        }
+        release {
+            minifyEnabled false
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
